@@ -1,0 +1,9 @@
+source,target,relationship
+BORR-200,BROKER-55,submitted_by
+BORR-201,BROKER-55,submitted_by
+BORR-200,EMP-FAKE-9,claims_employment
+BORR-201,EMP-FAKE-9,claims_employment
+BORR-200,ADDR-900,uses_address
+BORR-201,ADDR-900,uses_address
+APP-1002,PROPERTY-777,finances
+APP-1004,PROPERTY-778,finances

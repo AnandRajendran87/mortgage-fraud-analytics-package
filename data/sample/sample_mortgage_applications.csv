@@ -1,0 +1,6 @@
+application_id,loan_amount,income_variance_score,document_anomaly_score,ocr_mismatch_score,employment_verification_risk_score,bank_statement_consistency_score,occupancy_risk_score,property_distance_km,broker_risk_score,graph_community_risk_score,application_edit_count,document_replacement_count,fraud_label
+MTG-1001,320000,0.1,0.12,0.08,0.1,0.88,0.12,15,0.1,0.08,1,0,0
+MTG-1002,890000,0.88,0.84,0.77,0.82,0.3,0.86,1250,0.79,0.91,6,4,1
+MTG-1003,410000,0.15,0.1,0.09,0.12,0.9,0.18,25,0.12,0.15,1,1,0
+MTG-1004,975000,0.91,0.89,0.85,0.87,0.25,0.9,875,0.83,0.88,7,5,1
+MTG-1005,280000,0.18,0.13,0.1,0.14,0.84,0.2,40,0.18,0.17,2,1,0
